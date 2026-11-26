@@ -6,4 +6,4 @@
  *    Contoh: 'https://script.google.com/macros/s/AKfycb.../exec'
  * Selagi belum diisi, laman berjalan dalam mod demo.
  * ============================================================ */
-window.PK_API = 'https://script.google.com/macros/s/AKfycbzqPL1UM9fp8LCYUHF-_KFWAQWD5L0E692l_ZTJyBDJTMNYc2Vr8lS-CpjlCcS_uv4O/exec';
+window.PK_API = 'https://script.google.com/a/macros/moe-dl.edu.my/s/AKfycbyd45qPqg2WufQcBBRmLmalvUFLgkeq4A5GPFLHXyiw57gASr56RBHRFBlsjbEjfRgx/exec';
